@@ -116,7 +116,7 @@ These are drawn from public listings, ticketing pages and social posts. The five
 | Prices & package contents | Garden Intimate **from KES 85,000**, Signature Garden Celebration **from KES 280,000**, Full-Service & Festivals **from KES 650,000**; add-ons KES 15,000–35,000; budget ranges in the form | `services.html`, `contact.html` |
 | "Six garden spaces", "300+ events hosted" | Sample figures | `index.html`, `about.html` |
 | Space names | The Gazebo Lawn, The Pavilion Lawn, The Terrace, Festival grounds / Main Stage | `services.html`, `contact.html` |
-| Founder &amp; CEO | **Mary Wangari** — name supplied by the venue. Her signature (`index.html`, `about.html`) and bio wording on `index.html` / `about.html` are sample copy. The founder card on `about.html` uses an **"MW" monogram** (no stock portrait) — replace it with a real photo of Mary when available. | `index.html`, `about.html` |
+| Founder &amp; CEO | **Mary** — name supplied by the venue. Her signature (`index.html`, `about.html`) and bio wording on `index.html` / `about.html` are sample copy. The founder card on `about.html` uses an **"MW" monogram** (no stock portrait) — replace it with a real photo of Mary when available. | `index.html`, `about.html` |
 | Team / roles | The earlier sample team members (Amina Hassan, Faith Njeri, Brian Otieno) and their stock portraits have been **removed**. `about.html` now has a generic "Who looks after your day" roles list (Events &amp; hosting, Grounds &amp; gardens, Client care &amp; suppliers) — confirm real names/roles with the client if they want profiles. | `about.html` |
 | Timeline | 2016 / 2019 / 2023 / 2026 chapters | `about.html` |
 | Testimonials | "Wanjiru & Brian K.", "Achieng' O.", "Daniel Okafor" and their quotes | `index.html` |
