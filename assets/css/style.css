@@ -2200,6 +2200,13 @@ body.has-hero .site-header:not(.is-scrolled):not(.nav-open) .header-cta .btn:hov
 }
 .form-notice[hidden] { display: none; }
 .form-notice svg { flex: none; width: 18px; height: 18px; margin-top: 2px; color: var(--sage-deep); }
+.form-notice--error {
+  background: #FBEAE7;
+  border-color: rgba(162, 57, 46, .24);
+  color: var(--error);
+}
+.form-notice--error svg { color: var(--error); }
+.btn[disabled] { opacity: .65; cursor: wait; pointer-events: none; }
 .form-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;

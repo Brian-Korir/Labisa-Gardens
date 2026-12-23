@@ -578,8 +578,26 @@
       }
     });
 
+    var submitBtn = $('button[type="submit"]', inquiryForm);
+    var submitBtnHTML = submitBtn ? submitBtn.innerHTML : '';
+    var formSending = false;
+
+    var showFormNotice = function (message, isError) {
+      if (!formNotice || !formNoticeText) return;
+      formNotice.classList.toggle('form-notice--error', !!isError);
+      formNoticeText.textContent = message;
+      formNotice.hidden = false;
+    };
+
+    var resetSubmitBtn = function () {
+      if (!submitBtn) return;
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = submitBtnHTML;
+    };
+
     inquiryForm.addEventListener('submit', function (e) {
       e.preventDefault();
+      if (formSending) return;
 
       var firstInvalid = null;
       validators.forEach(function (config) {
@@ -595,21 +613,62 @@
         return;
       }
 
-      var firstName = ($('#firstName').value || '').trim();
-      if (successName) successName.textContent = firstName;
+      var formData = new FormData(inquiryForm);
+      var payload = {};
+      formData.forEach(function (value, key) {
+        if (key === 'botcheck') return;
+        payload[key] = key === 'consent' ? (value ? 'Yes' : 'No') : value;
+      });
 
-      inquiryForm.hidden = true;
-      if (formHead) formHead.hidden = true;
+      formSending = true;
       if (formNotice) formNotice.hidden = true;
-
-      if (formSuccess) {
-        formSuccess.classList.add('is-visible');
-        formSuccess.setAttribute('tabindex', '-1');
-        formSuccess.focus({ preventScroll: true });
-        if (typeof formSuccess.scrollIntoView === 'function') {
-          formSuccess.scrollIntoView({ block: 'center', behavior: reduceMotion ? 'auto' : 'smooth' });
-        }
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending inquiry\u2026';
       }
+
+      fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify(payload)
+      })
+        .then(function (response) {
+          return response.json().then(function (data) {
+            return { ok: response.ok, data: data };
+          });
+        })
+        .then(function (result) {
+          if (!result.ok || !result.data || !result.data.success) {
+            throw new Error((result.data && result.data.message) || 'Submission failed');
+          }
+
+          formSending = false;
+          resetSubmitBtn();
+
+          var firstName = ($('#firstName').value || '').trim();
+          if (successName) successName.textContent = firstName;
+
+          inquiryForm.hidden = true;
+          if (formHead) formHead.hidden = true;
+          if (formNotice) formNotice.hidden = true;
+
+          if (formSuccess) {
+            formSuccess.classList.add('is-visible');
+            formSuccess.setAttribute('tabindex', '-1');
+            formSuccess.focus({ preventScroll: true });
+            if (typeof formSuccess.scrollIntoView === 'function') {
+              formSuccess.scrollIntoView({ block: 'center', behavior: reduceMotion ? 'auto' : 'smooth' });
+            }
+          }
+        })
+        .catch(function () {
+          formSending = false;
+          resetSubmitBtn();
+          showFormNotice('Sorry, we could not send your inquiry just now. Please try again, or reach us directly on 0112838313 or at hello@labisagardens.co.ke.', true);
+        });
     });
 
     if (resetBtn) {
@@ -617,7 +676,10 @@
         inquiryForm.reset();
         inquiryForm.hidden = false;
         if (formHead) formHead.hidden = false;
-        if (formNotice) formNotice.hidden = true;
+        if (formNotice) {
+          formNotice.hidden = true;
+          formNotice.classList.remove('form-notice--error');
+        }
         if (formSuccess) formSuccess.classList.remove('is-visible');
         $$('.field.has-error', inquiryForm).forEach(function (field) {
           field.classList.remove('has-error');

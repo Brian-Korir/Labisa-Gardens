@@ -62,13 +62,13 @@ Then open <http://127.0.0.1:8123/>.
 - **FAQ accordion** on `services.html` with proper `aria-expanded` / `aria-controls`.
 - **Gallery filter** — buttons with `aria-pressed`, live count (`#galleryCount`), empty-state message (`#galleryEmpty`), deep-link support via `?filter=`.
 - **Lightbox** (`#lightbox`) — opens from any gallery item, preloads neighbours, closes on backdrop / Escape, ← → arrow keys navigate, Tab is trapped inside the dialog, focus returns to the triggering tile, and page scroll is locked while open.
-- **Contact form** (`#inquiryForm`) — client-side validation for first name, email, phone (optional but validated if filled), event type, event date (optional), guests (optional), message and consent. Friendly error messages, `aria-invalid`, error summary notice (`#formNotice`), and a success panel (`#formSuccess`) that greets the visitor by first name and can be reset (`#formReset`).
+- **Contact form** (`#inquiryForm`) — client-side validation for first name, email, phone (optional but validated if filled), event type, event date (optional), guests (optional), message and consent. Friendly error messages, `aria-invalid`, error summary notice (`#formNotice`), and a success panel (`#formSuccess`) that greets the visitor by first name and can be reset (`#formReset`). Submissions are sent via **Web3Forms** (`https://api.web3forms.com/submit`) using the hidden `access_key` in `contact.html` (currently linked to `boyelkorir@gmail.com` for the demo — replace the key when the client provides her preferred inbox). If sending fails, the form stays visible, the button is re-enabled, and a direct-call/email fallback notice is shown.
 - **Form prefill** — links such as `contact.html?service=wedding` preselect the event type and show a notice; `contact.html?package=signature` prefills the message. Supported values:
   - `?service=`: `wedding`, `celebration`, `corporate`, `festivals`, `floral` (plus plural aliases)
   - `?package=`: `intimate`, `signature`, `full`
 - **Footer newsletter** — email validation and confirmation note (`#newsletterNote`).
 
-> **Forms are front-end only.** The inquiry form and newsletter do **not** send or store anything — they show a validation/success state in the browser. Before launch, connect them to a backend or a form service (a PHP mailer, Formspree, Web3Forms, Netlify Forms, etc.). The markup already has `id`s and `name`s on every field.
+> **Inquiry email is live via Web3Forms.** The inquiry form sends real submissions through Web3Forms to the inbox tied to its access key. The footer newsletter remains front-end only — it shows a confirmation state but does not store or send anything; connect it to a form service before relying on it.
 
 ### Accessibility & motion
 
