@@ -13,7 +13,7 @@ Built with plain HTML, CSS and vanilla JavaScript — no build step, no framewor
 | `index.html` | Home — hero with rating, welcome/introduction, stats, four services preview, Kenyan inspiration mosaic, planning process, testimonial slider, "Events hosted at the gardens" strip (links to signature events), call-to-action band. |
 | `services.html` | Services & packages — four signature services (`#weddings`, `#celebrations`, `#corporate`, `#festivals`), three packages with pricing on request and a general inquiries panel (`#packages`), add-ons (`#add-ons`), FAQ accordion (`#faq`), CTA band. |
 | `gallery.html` | 26-image filterable inspiration gallery (All / Weddings / Celebrations / Corporate / Festivals & live / Floral & décor) with keyboard-accessible lightbox (`?filter=` deep links), followed by the **Signature events** section (`#signature-events`) listing publicly documented events hosted at Labisa Gardens. |
-| `about.html` | Story, stats, four values, timeline, founder card for Mary (first name only, monogram placeholder, no stock portrait), team roles, CTA band. |
+| `about.html` | Story, stats, four values, timeline, "About Labisa" brand card (monogram placeholder, no portrait), team roles, CTA band. |
 | `contact.html` | Inquiry form (validation, success panel, prefill via `?service=` / `?package=`), contact details, office hours, "what happens next", socials and a Google Maps embed of the venue. |
 
 Shared files:
@@ -89,7 +89,7 @@ The site was rebuilt for the real venue **Labisa Gardens**, but only a limited a
 - Location: **Eastern Bypass Road, towards Ruai, Nairobi, Kenya** (Park Gardens / Maili Saba side of the Eastern Bypass; MyWedding.co.ke lists a Plus code of `PXXP+6P8`).
 - Type: an outdoor **garden events venue** that has hosted weddings, corporate team-building days, church services/conventions, cultural festivals and live concerts (e.g. Kamba Experience, Zebstrong Festival).
 - **4.2★ from 73 reviews** on MyWedding.co.ke — used in the home hero and stats (a third-party listing elsewhere shows 80 reviews, so re-check which count/rating to display).
-- **Founder:** Mary — first name only, per the client's privacy request (no surname or title displayed).
+- **About the company:** No individual founder or personal details are displayed on the site, per the client's privacy request — the site refers only to **Labisa Gardens** and its team.
 
 ### Events publicly listed as hosted at Labisa Gardens
 
@@ -116,7 +116,7 @@ These are drawn from public listings, ticketing pages and social posts. The five
 | Package & add-on contents | Package names and included features are sample copy. **No prices are shown on the site** — pricing is shared personally on request via the inquiry form | `services.html`, `contact.html` |
 | "Six garden spaces", "300+ events hosted" | Sample figures | `index.html`, `about.html` |
 | Space names | The Gazebo Lawn, The Pavilion Lawn, The Terrace, Festival grounds / Main Stage | `services.html`, `contact.html` |
-| Founder card | **Mary** — first name only, with no title displayed, per the client's privacy request. Her signature (`index.html`, `about.html`) and bio wording are sample copy. The founder card on `about.html` uses an **"M" monogram** (no stock portrait) — replace it with a real photo of Mary when available. | `index.html`, `about.html` |
+| About Labisa card | Generic **Labisa Gardens** brand card — no individual founder details are shown, per the client's privacy request. The card on `about.html` uses an **"L" monogram** (no portrait) — replace it with a venue photo if desired. The bio wording is sample copy. | `about.html` |
 | Team / roles | The earlier sample team members (Amina Hassan, Faith Njeri, Brian Otieno) and their stock portraits have been **removed**. `about.html` now has a generic "Who looks after your day" roles list (Events &amp; hosting, Grounds &amp; gardens, Client care &amp; suppliers) — confirm real names/roles with the client if they want profiles. | `about.html` |
 | Timeline | 2016 / 2019 / 2023 / 2026 chapters | `about.html` |
 | Testimonials | "Wanjiru & Brian K.", "Achieng' O.", "Daniel Okafor" and their quotes | `index.html` |
