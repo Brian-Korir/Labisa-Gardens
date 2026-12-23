@@ -113,7 +113,7 @@ These are drawn from public listings, ticketing pages and social posts. The five
 | Social profiles | Generic `https://www.instagram.com/` and `https://www.facebook.com/` | Footer, contact page |
 | Office hours | Mon–Fri 8:00–17:00, Sat 9:00–17:00, Sun event days only, public holidays by appointment | `contact.html` |
 | "Reply within two business days", "25% deposit reserves your date", deposit/cancellation terms in the FAQ | Sample policies | `index.html`, `services.html`, `contact.html` |
-| Package & add-on contents | Package names and included features are sample copy. **No prices are shown on the site** — pricing is shared personally on request via the inquiry form; optional budget ranges remain in the form | `services.html`, `contact.html` |
+| Package & add-on contents | Package names and included features are sample copy. **No prices are shown on the site** — pricing is shared personally on request via the inquiry form | `services.html`, `contact.html` |
 | "Six garden spaces", "300+ events hosted" | Sample figures | `index.html`, `about.html` |
 | Space names | The Gazebo Lawn, The Pavilion Lawn, The Terrace, Festival grounds / Main Stage | `services.html`, `contact.html` |
 | Founder &amp; CEO | **Mary** — name supplied by the venue. Her signature (`index.html`, `about.html`) and bio wording on `index.html` / `about.html` are sample copy. The founder card on `about.html` uses an **"MW" monogram** (no stock portrait) — replace it with a real photo of Mary when available. | `index.html`, `about.html` |
