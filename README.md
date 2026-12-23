@@ -11,7 +11,7 @@ Built with plain HTML, CSS and vanilla JavaScript — no build step, no framewor
 | File | Purpose |
 | --- | --- |
 | `index.html` | Home — hero with rating, welcome/introduction, stats, four services preview, Kenyan inspiration mosaic, planning process, testimonial slider, "Events hosted at the gardens" strip (links to signature events), call-to-action band. |
-| `services.html` | Services & packages — four signature services (`#weddings`, `#celebrations`, `#corporate`, `#festivals`), three packages in KES (`#packages`), add-ons (`#add-ons`), FAQ accordion (`#faq`), CTA band. |
+| `services.html` | Services & packages — four signature services (`#weddings`, `#celebrations`, `#corporate`, `#festivals`), three packages with pricing on request and a general inquiries panel (`#packages`), add-ons (`#add-ons`), FAQ accordion (`#faq`), CTA band. |
 | `gallery.html` | 26-image filterable inspiration gallery (All / Weddings / Celebrations / Corporate / Festivals & live / Floral & décor) with keyboard-accessible lightbox (`?filter=` deep links), followed by the **Signature events** section (`#signature-events`) listing publicly documented events hosted at Labisa Gardens. |
 | `about.html` | Story, stats, four values, timeline, founder card for Mary Wangari (monogram placeholder, no stock portrait), team roles, CTA band. |
 | `contact.html` | Inquiry form (validation, success panel, prefill via `?service=` / `?package=`), contact details, office hours, "what happens next", socials and a Google Maps embed of the venue. |
@@ -113,7 +113,7 @@ These are drawn from public listings, ticketing pages and social posts. The five
 | Social profiles | Generic `https://www.instagram.com/` and `https://www.facebook.com/` | Footer, contact page |
 | Office hours | Mon–Fri 8:00–17:00, Sat 9:00–17:00, Sun event days only, public holidays by appointment | `contact.html` |
 | "Reply within two business days", "25% deposit reserves your date", deposit/cancellation terms in the FAQ | Sample policies | `index.html`, `services.html`, `contact.html` |
-| Prices & package contents | Garden Intimate **from KES 85,000**, Signature Garden Celebration **from KES 280,000**, Full-Service & Festivals **from KES 650,000**; add-ons KES 15,000–35,000; budget ranges in the form | `services.html`, `contact.html` |
+| Package & add-on contents | Package names and included features are sample copy. **No prices are shown on the site** — pricing is shared personally on request via the inquiry form; optional budget ranges remain in the form | `services.html`, `contact.html` |
 | "Six garden spaces", "300+ events hosted" | Sample figures | `index.html`, `about.html` |
 | Space names | The Gazebo Lawn, The Pavilion Lawn, The Terrace, Festival grounds / Main Stage | `services.html`, `contact.html` |
 | Founder &amp; CEO | **Mary** — name supplied by the venue. Her signature (`index.html`, `about.html`) and bio wording on `index.html` / `about.html` are sample copy. The founder card on `about.html` uses an **"MW" monogram** (no stock portrait) — replace it with a real photo of Mary when available. | `index.html`, `about.html` |
